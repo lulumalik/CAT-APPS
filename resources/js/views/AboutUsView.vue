@@ -109,23 +109,23 @@
           </div>
           <hr class="border-white/60 my-10 w-44 border-b-2 mx-auto" />
           <div class="relative overflow-hidden mt-10">
-            <div class="relative z-20 p-4 grid grid-cols-2 gap-4 md:flex md:flex-wrap md:justify-center md:gap-12">
+            <div class="relative z-20 p-1 sm:p-4 grid grid-cols-2 gap-3 sm:gap-4 md:flex md:flex-wrap md:justify-center md:gap-12">
               <article v-for="member in members" :key="member.name"
-                class="group flex flex-col items-center text-center rounded-2xl border border-border bg-gradient-to-b from-white via-gray-400 to-gray-500/80 p-5 w-full sm:w-[360px] hover:shadow-lg hover:-translate-y-1 transition-all duration-300 cursor-pointer focus:outline-none focus:ring-2 focus:ring-primary/40"
+                class="group last:col-span-2 last:max-w-[calc(50%-0.375rem)] sm:last:max-w-[calc(50%-0.5rem)] last:justify-self-center md:last:col-span-1 md:last:max-w-none flex h-full flex-col items-center text-center rounded-2xl border border-border bg-gradient-to-b from-white via-gray-400 to-gray-500/80 p-3.5 sm:p-5 w-full md:w-[360px] hover:shadow-lg hover:-translate-y-1 transition-all duration-300 cursor-pointer focus:outline-none focus:ring-2 focus:ring-primary/40"
                 role="button" tabindex="0" @click="openMemberModal(member)"
                 @keydown.enter.prevent="openMemberModal(member)" @keydown.space.prevent="openMemberModal(member)">
-                <div class="relative mb-4">
+                <div class="relative mb-3 sm:mb-4">
                   <div
-                    class="w-32 h-32 md:w-64 md:h-64 rounded-full overflow-hidden ring-4 ring-white shadow-lg border-2 border-primary/15 group-hover:ring-primary/30 group-hover:border-primary/30 transition-all duration-300">
+                    class="w-24 h-24 sm:w-32 sm:h-32 md:w-64 md:h-64 rounded-full overflow-hidden ring-4 ring-white shadow-lg border-2 border-primary/15 group-hover:ring-primary/30 group-hover:border-primary/30 transition-all duration-300">
                     <img :src="member.image" :alt="member.name"
                       class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
                   </div>
                 </div>
-                <h4 class="font-bold text-sm md:text-lg leading-snug text-white">{{ member.name }}</h4>
-                <p class="text-xs md:text-base text-white font-semibold mt-1 uppercase tracking-wide">{{
+                <h4 class="font-bold text-xs sm:text-sm md:text-lg leading-snug text-white">{{ member.name }}</h4>
+                <p class="text-[11px] sm:text-xs md:text-base text-white/95 font-semibold mt-1 uppercase tracking-wide">{{
                   member.jabatan }}
                 </p>
-                <span class="mt-3 inline-flex items-center text-[11px] md:text-xs font-semibold text-white">
+                <span class="mt-auto pt-3 inline-flex items-center text-[11px] md:text-xs font-semibold text-white">
                   Lihat profil
                 </span>
               </article>
@@ -197,7 +197,7 @@
 
                 <div class="org-split__through">
                   <div class="org-stem org-stem--bridge" />
-                  <div class="org-split__cols org-split__cols--three">
+                  <div class="org-split__cols">
                     <div class="org-split__col">
                       <div class="org-split__drop" />
                       <div class="org-node org-node-animated">
@@ -210,13 +210,6 @@
                       <div class="org-node org-node-animated">
                         <p class="org-node__role">{{ orgChart.eksternal.role }}</p>
                         <p class="org-node__name">{{ orgChart.eksternal.name }}</p>
-                      </div>
-                    </div>
-                    <div class="org-split__col">
-                      <div class="org-split__drop" />
-                      <div class="org-node org-node-animated">
-                        <p class="org-node__role">{{ orgChart.digitalMarketing.role }}</p>
-                        <p class="org-node__name">{{ orgChart.digitalMarketing.name }}</p>
                       </div>
                     </div>
                   </div>
@@ -442,7 +435,6 @@ const wahyuUrl = new URL('../../assets/anggota/wahyu.jpeg', import.meta.url).hre
 const rinaUrl = new URL('../../assets/anggota/rina.jpeg', import.meta.url).href
 const natashaUrl = new URL('../../assets/anggota/natasha.jpeg', import.meta.url).href
 const tutikUrl = new URL('../../assets/anggota/tutik.jpeg', import.meta.url).href
-const azharUrl = new URL('../../assets/anggota/azhar.jpeg', import.meta.url).href
 const skKemenkumhamUrl = new URL('../../assets/legal/sk-kemenkumham.png', import.meta.url).href
 const npwpUrl = new URL('../../assets/legal/npwp.png', import.meta.url).href
 const nibUrl = new URL('../../assets/legal/nib.png', import.meta.url).href
@@ -514,7 +506,6 @@ const orgChart = {
   bendahara: { role: 'Chief Financial Officer', name: 'KBP (P) Dra.Rina Regina' },
   internal: { role: 'Chief Academic Officer', name: 'AKBP (P) Dra.Natasha Yunita Pospos, S.H. M.T.C.P' },
   eksternal: { role: 'Chief Operating Officer', name: 'Kompol (P) Tutik' },
-  digitalMarketing: { role: 'Chief Marketing Officer', name: 'Iqbal Azhar Ramadhani, S. T' },
 }
 
 const members = [
@@ -604,32 +595,6 @@ const members = [
       education: ['S1 Ilmu Sosial', 'Pelatihan Public Relations'],
       organization: ['Pengurus Hubungan Eksternal', 'Tim Kemitraan Strategis'],
       work: ['Koordinator Bidang Eksternal', 'Pengembang Jejaring Kolaborasi Program'],
-    },
-  },
-  {
-    name: 'Iqbal Azhar Ramadhani , S. T',
-    image: azharUrl,
-    jabatan: 'Chief Marketing Officer',
-    profile: {
-      birthPlaceDate: 'Bandung, 4 Maret 1994',
-      summary:
-        'Menjabat sebagai CMO (Chief Marketing Officer). Bertanggung jawab penuh atas seluruh aktivitas pemasaran, pengembangan merek (branding), dan strategi periklanan untuk mendorong pertumbuhan bisnis.',
-      education: [
-        'D3 Teknik Perancangan Mesin – Politeknik Manufaktur Bandung (2011)',
-        'S1 Teknik Industri – Widyatama (2016)',
-      ],
-      organizationHeading: 'Pengalaman Organisasi',
-      organization: [
-        'Ketua Bisnis Incubator POLMAN (2012–2013)',
-        'Ketua Asosiasi Bisnis Mahasiswa Bandung Utara (2011–2013)',
-      ],
-      work: [
-        'Sect Spv Boiler Indofood (2014–2017)',
-        'R&D Design PT Pudak (2017–2020)',
-        'Cost Estimator PT Pudak (2021–2026)',
-        'Digital Marketing Practitioner and Trainer',
-        'Konsultan Digital Marketing and Branding (2019–2026)',
-      ],
     },
   },
 ]
@@ -1298,7 +1263,7 @@ onBeforeUnmount(() => {
   flex-direction: column;
   align-items: center;
   width: 100%;
-  max-width: 44rem;
+  max-width: 60rem;
 }
 
 .org-split__through {
@@ -1358,7 +1323,7 @@ onBeforeUnmount(() => {
   position: relative;
   display: flex;
   justify-content: center;
-  align-items: flex-start;
+  align-items: stretch;
   gap: var(--org-gap);
   width: 100%;
 }
@@ -1370,6 +1335,14 @@ onBeforeUnmount(() => {
   display: flex;
   flex-direction: column;
   align-items: center;
+}
+
+.org-split__col .org-node {
+  width: 100%;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }
 
 .org-split__cols:not(.org-split__cols--three) .org-split__col:first-child::after,

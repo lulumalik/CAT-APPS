@@ -5,10 +5,10 @@
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta name="csrf-token" content="{{ csrf_token() }}">
 
-        <title>{{ isset($material) ? $material->title : 'Kursus Platform - Aplikasi Computer Assisted Test (CAT) & Bank Soal' }}</title>
+        <title>{{ isset($material) ? $material->title : 'Pratistha Cendekia Prestasi - Kursus Persiapan Seleksi Taruna AKPOL dan Bintara Polisi' }}</title>
         <meta name="google-site-verification" content="3BKjZP1aZxV2_eiwV5SdDcjvO2RQ9ETnp_fwFVj0AVA" />
-        <meta name="description" content="{{ isset($material) ? Str::limit(strip_tags($material->content), 160) : 'Kursus Platform membantu pembuatan bank soal, penjadwalan tes, ujian online berbasis waktu, penilaian otomatis, dan leaderboard peringkat peserta.' }}">
-        <meta name="keywords" content="CAT, Computer Assisted Test, ujian online, tryout, bank soal, CBT, ranking, assessment, evaluasi{{ isset($material) && $material->category ? ', ' . $material->category : '' }}">
+        <meta name="description" content="{{ isset($material) ? Str::limit(strip_tags($material->content), 160) : 'Lembaga kursus persiapan seleksi Taruna AKPOL dan Bintara Polisi di Bandung dengan pembinaan intensif, materi prediktif, dan pengajar profesional.' }}">
+        <meta name="keywords" content="kursus persiapan AKPOL, persiapan seleksi Taruna AKPOL, bintara polisi, seleksi Polri, bimbel AKPOL, tryout, CAT, bank soal{{ isset($material) && $material->category ? ', ' . $material->category : '' }}">
         <meta name="robots" content="index,follow">
         <meta name="theme-color" content="#123B8F">
         <link rel="canonical" href="{{ url()->current() }}">
@@ -17,14 +17,14 @@
         <link rel="icon" type="image/png" sizes="16x16" href="{{ Vite::asset('resources/assets/favicon_io/favicon-16x16.png') }}">
         <link rel="apple-touch-icon" sizes="180x180" href="{{ Vite::asset('resources/assets/favicon_io/apple-touch-icon.png') }}">
         <meta property="og:type" content="{{ isset($material) ? 'article' : 'website' }}">
-        <meta property="og:site_name" content="Kursus Platform">
-        <meta property="og:title" content="{{ isset($material) ? $material->title : 'Kursus Platform - Aplikasi Computer Assisted Test (CAT) & Bank Soal' }}">
-        <meta property="og:description" content="{{ isset($material) ? Str::limit(strip_tags($material->content), 160) : 'Kursus Platform membantu pembuatan bank soal, penjadwalan tes, ujian online berbasis waktu, penilaian otomatis, dan leaderboard peringkat peserta.' }}">
+        <meta property="og:site_name" content="Pratistha Cendekia Prestasi">
+        <meta property="og:title" content="{{ isset($material) ? $material->title : 'Pratistha Cendekia Prestasi - Kursus Persiapan Seleksi Taruna AKPOL dan Bintara Polisi' }}">
+        <meta property="og:description" content="{{ isset($material) ? Str::limit(strip_tags($material->content), 160) : 'Lembaga kursus persiapan seleksi Taruna AKPOL dan Bintara Polisi di Bandung dengan pembinaan intensif, materi prediktif, dan pengajar profesional.' }}">
         <meta property="og:url" content="{{ url()->current() }}">
         <meta property="og:image" content="{{ Vite::asset('resources/assets/favicon_io/android-chrome-512x512.png') }}">
         <meta name="twitter:card" content="summary">
-        <meta name="twitter:title" content="{{ isset($material) ? $material->title : 'Kursus Platform - Aplikasi Computer Assisted Test (CAT) & Bank Soal' }}">
-        <meta name="twitter:description" content="{{ isset($material) ? Str::limit(strip_tags($material->content), 160) : 'Kursus Platform membantu pembuatan bank soal, penjadwalan tes, ujian online berbasis waktu, penilaian otomatis, dan leaderboard peringkat peserta.' }}">
+        <meta name="twitter:title" content="{{ isset($material) ? $material->title : 'Pratistha Cendekia Prestasi - Kursus Persiapan Seleksi Taruna AKPOL dan Bintara Polisi' }}">
+        <meta name="twitter:description" content="{{ isset($material) ? Str::limit(strip_tags($material->content), 160) : 'Lembaga kursus persiapan seleksi Taruna AKPOL dan Bintara Polisi di Bandung dengan pembinaan intensif, materi prediktif, dan pengajar profesional.' }}">
         <!-- Google tag (gtag.js) -->
         <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZC3ET33JBC"></script>
         <script>

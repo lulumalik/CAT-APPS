@@ -4,7 +4,7 @@
     class="bg-background rounded-3xl min-h-screen border-2 border-border font-sans text-text"
   >
     <StickyHeader v-if="showSidebarNav" />
-    <div :class="showSidebarNav ? 'pt-20 md:pt-0 md:pl-72' : ''" style="overflow-x: hidden !important;">
+    <div :class="showSidebarNav ? 'pt-20 md:pt-0 md:pl-72' : ''" style="overflow-x: clip !important;">
       <router-view />
     </div>
     

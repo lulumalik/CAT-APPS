@@ -1,5 +1,5 @@
 <template>
-  <main class="auth-right-pane min-h-screen text-text rounded-3xl">
+  <main class="auth-right-pane min-h-screen text-text rounded-3xl" style="overflow: clip;">
     <span class="auth-visual-stripe fixed top-0 left-0 w-full h-full" style="z-index: -10;" />
     <div class="fixed top-4 inset-x-0 z-40 px-4 md:px-10">
       <div
@@ -73,95 +73,95 @@
         <div class="relative z-10 grid gap-8 lg:grid-cols-[1.25fr_0.95fr] items-center">
           <div>
             <div
-              class="inline-flex items-center gap-2 rounded-full border border-yellow-300/70 bg-yellow-300/10 px-4 py-1.5 text-[11px] font-extrabold uppercase tracking-[0.18em] text-yellow-200">
-              Program Persiapan Taruna Akademi POLRI
+              class="inline-flex items-center gap-2 rounded-full border border-yellow-300/70 bg-yellow-300/10 px-4 py-1.5 text-center sm:text-left text-[11px] font-extrabold uppercase leading-snug tracking-[0.18em] text-yellow-200">
+              Program Persiapan Seleksi Taruna AKPOL dan Bintara Polisi
             </div>
             <h1 class="mt-5 text-3xl md:text-5xl font-black leading-[1.1] tracking-tight text-white">
-              Persiapan AKPOL yang Intensif, Eksklusif, dan Terarah.
+              Persiapan Seleksi Taruna AKPOL dan Bintara Polisi yang Intensif, Eksklusif, dan Terarah.
             </h1>
             <p class="mt-4 max-w-2xl text-sm md:text-base text-blue-100 font-semibold leading-relaxed">
-              ​Bingung memulai persiapan AKPOL dari mana? Serahkan pada ahlinya. Pratistha Cendekia Prestasi menyediakan
-              ekosistem belajar profesional dengan fasilitas premium untuk memastikan setiap calon peserta tampil
-              maksimal di seluruh tahapan seleksi.
+              Bingung memulai persiapan seleksi Taruna AKPOL dan Bintara Polisi dari mana? Serahkan pada ahlinya.
+              Pratistha Cendekia Prestasi menyediakan ekosistem belajar profesional dengan fasilitas premium untuk
+              memastikan setiap calon taruna AKPOL dan bintara polisi tampil maksimal di seluruh tahapan seleksi.
             </p>
             <p class="mt-3 max-w-2xl text-xs md:text-sm text-blue-50 font-semibold">
               Alamat kantor Jl. Sukamaju no. 142, Cipadung Kulon, Kec. Panyileukan, Kota Bandung - Jabar 40614
             </p>
 
-            <div class="mt-6 flex flex-wrap items-center gap-3">
+            <div class="mt-6 flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3">
               <router-link to="/free-tryout"
-                class="cta-tryout-animated px-7 py-3 rounded-full text-white text-sm md:text-base font-bold transition-all">
+                class="cta-tryout-animated w-full sm:w-auto justify-center text-center px-7 py-3 rounded-full text-white text-sm md:text-base font-bold transition-all">
                 Konsultasi Sekarang
               </router-link>
               <router-link type="button"
-                class="px-7 py-3 rounded-full cursor-pointer border-2 border-blue-100 text-white text-sm md:text-base font-bold bg-white/10 hover:bg-white/20 transition-all"
+                class="w-full sm:w-auto inline-flex items-center justify-center text-center px-7 py-3 rounded-full cursor-pointer border-2 border-blue-100 text-white text-sm md:text-base font-bold bg-white/10 hover:bg-white/20 transition-all"
                 to="/signup">
                 Daftar Peserta Kursus
               </router-link>
             </div>
 
             <div
-              class="mt-6 rounded-2xl border border-red-200/40 bg-orange-500/70 pr-4 pt-4 pb-4 pl-36 md:pl-40 backdrop-blur-sm relative">
+              class="mt-6 rounded-2xl border border-red-200/40 bg-orange-500/70 pr-4 pt-4 pb-4 pl-28 sm:pl-36 md:pl-40 backdrop-blur-sm relative">
               <img src="../../assets/promo.png" alt="Promo Early Bird"
-                class=" absolute top-0 md:-top-8 -left-8 z-10 object-cover w-44" />
+                class="absolute top-1/2 -translate-y-1/2 -left-3 sm:-left-6 md:top-[-2rem] md:translate-y-0 md:-left-8 z-10 object-contain w-28 sm:w-36 md:w-44" />
               <p class="text-[11px] md:text-sm font-extrabold uppercase tracking-[0.16em] text-white">Promo Early Bird
               </p>
-              <p class="mt-1 text-sm md:text-base font-bold text-white">Dapatkan promo spesial untuk <b
+              <p class="mt-1 text-xs sm:text-sm md:text-base font-bold text-white">Dapatkan promo spesial untuk <b
                   class="text-[gold]">10 Pendaftar
                   Pertama.</b></p>
             </div>
           </div>
           <div class="relative mx-auto w-full max-w-md">
-            <div class="flex items-end gap-4 w-[220px] mb-8">
-              <img src="../../assets/logo.png" alt="Logo" class="w-full h-full object-cover" />
-              <img src="../../assets/pppolri.png" alt="Logo" class="w-full h-full object-cover" />
+            <div class="mb-6 sm:mb-8 flex w-full items-center justify-center gap-4 sm:gap-6">
+              <img src="../../assets/logo.png" alt="Logo" class="h-24 sm:h-28 md:h-32 w-auto max-w-[44%] object-contain" />
+              <img src="../../assets/pppolri.png" alt="Logo" class="h-24 sm:h-28 md:h-32 w-auto max-w-[44%] object-contain" />
             </div>
             <div class="grid grid-cols-2 gap-3 rounded-3xl border border-white/25 bg-white/10 p-3 shadow-2xl">
               <div class="overflow-hidden rounded-2xl bg-[#333]">
-                <img :src="taruna" alt="Taruna" class="h-[300px] w-full object-cover object-top" />
+                <img :src="taruna" alt="Taruna" class="h-[240px] sm:h-[300px] w-full object-cover object-top" />
               </div>
               <div class="overflow-hidden rounded-2xl bg-[#333]">
-                <img :src="taruni" alt="Taruni" class="h-[300px] w-full object-cover object-top" />
+                <img :src="taruni" alt="Taruni" class="h-[240px] sm:h-[300px] w-full object-cover object-top" />
               </div>
             </div>
             <div
-              class="absolute -bottom-6 left-1/2 -translate-x-1/2 w-[92%] rounded-2xl border border-white/25 bg-[#333]/90 px-4 py-3 text-center shadow-xl">
-              <p class="text-3xl font-black text-white">Garansi</p>
-              <p class="text-sm font-semibold text-blue-100">100% membentuk calon-calon polisi terbaik</p>
+              class="absolute -bottom-5 sm:-bottom-6 left-1/2 -translate-x-1/2 w-[92%] rounded-2xl border border-white/25 bg-[#333]/95 px-4 py-2.5 sm:py-3 text-center shadow-xl">
+              <p class="text-2xl sm:text-3xl font-black text-white">Garansi</p>
+              <p class="text-xs sm:text-sm font-semibold text-blue-100">100% membentuk calon taruna AKPOL dan bintara polisi terbaik</p>
             </div>
           </div>
         </div>
 
-        <div class="relative z-10 mt-14 grid grid-cols-3 md:grid-cols-2 md:grid-cols-3 gap-3">
-          <article class="rounded-2xl border border-white/25 bg-white/10 p-4 text-center">
-            <div class="flex items-center justify-center gap-2">
+        <div class="relative z-10 mt-12 sm:mt-14 grid grid-cols-3 gap-2 sm:gap-3">
+          <article class="rounded-2xl border border-white/25 bg-white/10 px-2 py-3 sm:p-4 text-center">
+            <div class="flex items-center justify-center gap-1.5 sm:gap-2">
               <div
-                class="inline-flex h-5 w-5 md:h-10 md:w-10 items-center justify-center rounded-full bg-white/20 text-white">
+                class="inline-flex h-5 w-5 md:h-10 md:w-10 shrink-0 items-center justify-center rounded-full bg-white/20 text-white">
                 <NotebookPen class="w-3 h-3 md:h-5 md:w-5" />
               </div>
-              <p class="text-xl md:text-3xl font-black text-white">99%</p>
+              <p class="text-lg sm:text-xl md:text-3xl font-black text-white">99%</p>
             </div>
-            <p class="mt-1 text-xs md:text-sm font-semibold text-blue-100">Materi Prediktif</p>
+            <p class="mt-1 text-[11px] sm:text-xs md:text-sm font-semibold leading-tight text-blue-100">Materi Prediktif</p>
           </article>
-          <article class="rounded-2xl border border-white/25 bg-white/10 p-4 text-center">
-            <div class="flex items-center justify-center gap-2">
+          <article class="rounded-2xl border border-white/25 bg-white/10 px-2 py-3 sm:p-4 text-center">
+            <div class="flex items-center justify-center gap-1.5 sm:gap-2">
               <div
-                class="inline-flex h-5 w-5 md:h-10 md:w-10 items-center justify-center rounded-full bg-white/20 text-white">
+                class="inline-flex h-5 w-5 md:h-10 md:w-10 shrink-0 items-center justify-center rounded-full bg-white/20 text-white">
                 <Crown class="w-3 h-3 md:h-5 md:w-5" />
               </div>
-              <p class="text-xl md:text-3xl font-black text-white">20+</p>
+              <p class="text-lg sm:text-xl md:text-3xl font-black text-white">20+</p>
             </div>
-            <p class="mt-1 text-xs md:text-sm font-semibold text-blue-100">Tahun Pengalaman</p>
+            <p class="mt-1 text-[11px] sm:text-xs md:text-sm font-semibold leading-tight text-blue-100">Tahun Pengalaman</p>
           </article>
-          <article class="rounded-2xl border border-white/25 bg-white/10 p-4 text-center">
-            <div class="flex items-center justify-center gap-2">
+          <article class="rounded-2xl border border-white/25 bg-white/10 px-2 py-3 sm:p-4 text-center">
+            <div class="flex items-center justify-center gap-1.5 sm:gap-2">
               <div
-                class="inline-flex h-5 w-5 md:h-10 md:w-10 items-center justify-center rounded-full bg-white/20 text-white">
+                class="inline-flex h-5 w-5 md:h-10 md:w-10 shrink-0 items-center justify-center rounded-full bg-white/20 text-white">
                 <GraduationCap class="w-3 h-3 md:h-5 md:w-5" />
               </div>
-              <p class="text-xl md:text-3xl font-black text-white">100%</p>
+              <p class="text-lg sm:text-xl md:text-3xl font-black text-white">100%</p>
             </div>
-            <p class="mt-1 text-xs md:text-sm font-semibold text-blue-100">Pengajar Profesional</p>
+            <p class="mt-1 text-[11px] sm:text-xs md:text-sm font-semibold leading-tight text-blue-100">Pengajar Profesional</p>
           </article>
         </div>
       </div>
@@ -189,7 +189,7 @@
       </div>
     </div>
 
-    <section id="leaders">
+    <section id="leaders" class="scroll-mt-24">
       <div class="page-shell px-4 md:px-0">
         <div class="overflow-visible">
           <div class="leaders-demo-layout">
@@ -215,16 +215,16 @@
                 </div>
               </Transition>
               <div ref="leaderCarouselRef"
-                class="leader-vertical-carousel absolute left-1/2 -translate-x-1/2 -bottom-12 mt-4 z-20 grid grid-flow-col auto-cols-[6.8rem] grid-rows-1 gap-3 w-[calc(100%-1rem)] max-w-xl overflow-x-auto overflow-y-hidden snap-x snap-mandatory scroll-smooth xl:left-auto xl:translate-x-0 xl:-right-16 xl:top-32 xl:bottom-auto xl:grid-flow-row xl:auto-cols-auto xl:grid-cols-2 xl:w-[16rem] xl:max-h-none xl:gap-2.5 xl:overflow-visible xl:snap-none"
+                class="leader-vertical-carousel absolute left-1/2 -translate-x-1/2 -bottom-10 mt-4 z-20 grid grid-cols-4 gap-2 w-[calc(100%-0.5rem)] max-w-xl overflow-visible xl:left-auto xl:translate-x-0 xl:-right-16 xl:top-32 xl:bottom-auto xl:grid-flow-row xl:grid-cols-2 xl:w-[16rem] xl:max-h-none xl:gap-2.5 xl:overflow-visible"
                 @scroll.passive="onLeaderScroll">
                 <article v-for="(leader, index) in leaders" :key="leader.name"
                   :ref="(el) => setLeaderSlideRef(el, index)"
-                  class="shrink-0 snap-center cursor-pointer overflow-hidden w-10/12 xl:w-full mx-auto rounded-md border border-border bg-[#1c1d2f] p-1 xl:p-1.5 shadow transition-all duration-300 aspect-[3/4]"
+                  class="min-w-0 cursor-pointer overflow-hidden w-full rounded-md border border-border bg-[#1c1d2f] p-1 xl:p-1.5 shadow transition-all duration-300 aspect-[3/4]"
                   :class="activeLeaderIndex === index
-                    ? 'scale-[1.01] border-3 border-white shadow-lg shadow-white/20'
+                    ? 'scale-[1.01] border-2 border-white shadow-lg shadow-white/20'
                     : 'xl:opacity-70 hover:opacity-100'" @click="goToLeader(index)">
                   <img :src="leader.image" :alt="leader.name"
-                    class="h-24 md:h-28 xl:h-full w-full rounded-md object-cover" />
+                    class="h-full w-full rounded-md object-cover object-top" />
                 </article>
               </div>
               <div class="xl:hidden absolute -bottom-24 left-1/2 -translate-x-1/2 z-30 flex items-center gap-3">
@@ -325,8 +325,8 @@
               <div class="mt-5 flex items-start justify-center lg:justify-start gap-3">
                 <Quote class="h-7 w-7 shrink-0 text-yellow-300/80" />
                 <p class="text-sm md:text-base font-semibold text-blue-100 leading-relaxed max-w-md">
-                  Dokumentasi nyata proses belajar, pembinaan jasmani, dan kebersamaan calon taruna Pratistha Cendekia
-                  Prestasi.
+                  Dokumentasi nyata proses belajar, pembinaan jasmani, dan kebersamaan calon taruna AKPOL dan bintara
+                  polisi di Pratistha Cendekia Prestasi.
                 </p>
               </div>
               <button type="button" @click="openGallery(0)"
@@ -409,11 +409,11 @@
 
     <section class="px-5 md:px-10 pb-14 relative z-10">
       <div class="page-shell rounded-[2rem] bg-black text-white p-8 md:p-10 shadow-2xl shadow-[#000] fade-up delay-3">
-        <h2 class="text-2xl md:text-3xl font-bold mb-3">Bagaimana Siap naik level untuk persiapan Akademi Kepolisian?
+        <h2 class="text-2xl md:text-3xl font-bold mb-3">Siap Naik Level untuk Seleksi Taruna AKPOL dan Bintara Polisi?
         </h2>
         <p class="text-white/80">
-          Bergabung sebagai peserta, lengkapi pendaftaran secara bertahap, lalu ikuti program kelas kursus online dengan
-          standar pembelajaran profesional.
+          Bergabung sebagai peserta, lengkapi pendaftaran secara bertahap, lalu ikuti program kelas kursus persiapan
+          seleksi Taruna AKPOL dan Bintara Polisi dengan standar pembelajaran profesional.
         </p>
         <div class="mt-6 flex flex-wrap gap-3">
           <router-link to="/free-tryout"
@@ -432,48 +432,49 @@
     <Teleport to="body">
       <Transition name="member-slide-fade">
         <div v-if="isLeaderDetailModalOpen"
-          class="fixed inset-0 z-[119] flex items-center justify-center bg-black/55 p-4 backdrop-blur-[2px]"
+          class="fixed inset-0 z-[119] flex items-end sm:items-center justify-center bg-black/60 p-0 sm:p-4 backdrop-blur-[2px]"
           role="dialog" aria-modal="true" aria-labelledby="leader-detail-modal-title"
           @click.self="closeLeaderDetailModal">
           <article
-            class="leader-profile-card w-full max-w-2xl rounded-3xl relative overflow-hidden p-6 shadow-xl">
-            <div class="absolute inset-0 leader-profile-card__bg rounded-[2rem]"></div>
-            <div class="relative min-h-[390px] text-[#e8d5a3]">
-              <div class="flex items-center justify-end">
-                <button type="button"
-                  class="inline-flex h-9 w-9 items-center justify-center rounded-full border border-[#c9a84c]/70 bg-black/30 text-[#e8d5a3] hover:bg-[#c9a84c]/15 transition-colors"
-                  aria-label="Tutup detail pimpinan" @click="closeLeaderDetailModal">
-                  <XIcon class="h-4 w-4" />
-                </button>
-              </div>
+            class="w-full sm:max-w-2xl flex flex-col overflow-hidden rounded-t-2xl sm:rounded-2xl border border-[#c9a84c]/35 bg-[#14161D] shadow-2xl shadow-black/40 max-h-[88dvh]">
+            <div class="shrink-0 flex items-center justify-between gap-4 border-b border-[#c9a84c]/20 bg-[#181B24] px-5 py-4">
+              <p id="leader-detail-modal-title" class="text-xs sm:text-sm font-medium text-[#e8d5a3]">
+                Profil {{ leaders[activeLeaderIndex].jabatan }}
+              </p>
+              <button type="button"
+                class="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-[#c9a84c]/35 bg-white/5 text-[#e8d5a3] hover:bg-white/10 transition-colors cursor-pointer"
+                aria-label="Tutup detail pimpinan" @click="closeLeaderDetailModal">
+                <XIcon class="h-4 w-4" :stroke-width="1.5" />
+              </button>
+            </div>
+
+            <div class="flex-1 min-h-0 overflow-y-auto overscroll-contain p-5 sm:p-6 text-[#e8d5a3]">
               <Transition :name="leaderTransitionName" mode="out-in" @before-leave="onLeaderInfoBeforeLeave"
                 @after-enter="onLeaderInfoAfterEnter" @enter-cancelled="onLeaderInfoAfterEnter"
                 @leave-cancelled="onLeaderInfoAfterEnter">
-                <div :key="`leader-mobile-info-${activeLeaderIndex}`" class="mt-4">
-                  <p id="leader-detail-modal-title"
-                    class="text-[14px] font-bold uppercase tracking-[0.18em] relative z-20 text-center text-[#c9a84c]">
-                    Profil {{ leaders[activeLeaderIndex].jabatan }}
-                  </p>
-                  <h3 class="mt-2 text-2xl font-extrabold leading-tight tracking-tight relative z-20 text-center text-white">
+                <div :key="`leader-mobile-info-${activeLeaderIndex}`">
+                  <h3 class="text-xl sm:text-2xl font-semibold leading-tight text-white">
                     {{ leaders[activeLeaderIndex].name }}
                   </h3>
-                  <p class="mt-2 text-md font-bold relative z-20 text-center text-[#d4af37]">{{ leaders[activeLeaderIndex].batch }}
+                  <p class="mt-1.5 text-sm font-medium text-[#d4af37]">
+                    {{ leaders[activeLeaderIndex].batch }}
                   </p>
 
-                  <div class="mt-5 rounded-xl text-center relative z-20">
-                    <p class="text-md font-bold uppercase tracking-[0.14em] border-b border-[#c9a84c]/55 pb-2 text-[#c9a84c]">Posisi Saat
-                      Ini
+                  <div class="mt-5 rounded-xl border border-[#c9a84c]/20 bg-[#1B1F2A] p-4">
+                    <p class="text-xs font-medium text-[#c9a84c] pb-2 border-b border-[#c9a84c]/20">
+                      Posisi saat ini
                     </p>
-                    <p class="mt-1 text-sm font-semibold leading-relaxed text-[#f0e6c8]">
+                    <p class="mt-2.5 text-sm font-medium leading-relaxed text-[#f0e6c8]">
                       {{ leaders[activeLeaderIndex].position }}
                     </p>
                   </div>
 
-                  <div class="mt-5 rounded-xl relative z-20">
-                    <p class="text-md font-bold uppercase tracking-[0.14em] text-center border-b border-[#c9a84c]/55 pb-2 text-[#c9a84c]">
-                      Jabatan Terakhir</p>
-                    <ul class="mt-3 space-y-2.5 text-sm font-semibold leading-relaxed text-[#f0e6c8]">
-                      <li v-for="line in leaders[activeLeaderIndex].highlights" :key="line" class="text-center">
+                  <div class="mt-4 rounded-xl border border-[#c9a84c]/20 bg-[#1B1F2A] p-4">
+                    <p class="text-xs font-medium text-[#c9a84c] pb-2 border-b border-[#c9a84c]/20">
+                      Jabatan terakhir
+                    </p>
+                    <ul class="mt-2.5 space-y-2 text-sm leading-relaxed text-[#f0e6c8] list-disc pl-4">
+                      <li v-for="line in leaders[activeLeaderIndex].highlights" :key="line">
                         <span>{{ line }}</span>
                       </li>
                     </ul>
@@ -485,98 +486,108 @@
         </div>
       </Transition>
     </Teleport>
+
     <Teleport to="body">
       <Transition name="member-slide-fade">
         <div v-if="activeFeatureModal"
-          class="fixed inset-0 z-[120] flex items-center justify-center bg-black/50 p-4 backdrop-blur-[2px]"
+          class="fixed inset-0 z-[120] flex items-end sm:items-center justify-center bg-black/60 p-0 sm:p-4 backdrop-blur-[2px]"
           role="dialog" aria-modal="true" aria-labelledby="feature-modal-title" @click.self="closeFeatureModal">
           <div
-            class="w-full max-w-2xl overflow-hidden rounded-3xl border border-border bg-white shadow-2xl shadow-black/20">
+            class="w-full sm:max-w-xl flex flex-col overflow-hidden rounded-t-2xl sm:rounded-2xl border border-white/15 bg-[#1c1d2f] shadow-2xl shadow-black/40 max-h-[88dvh]">
+            <div class="h-1 w-full bg-[#eab308] shrink-0" />
             <div
-              class="flex items-start justify-between gap-4 border-b border-border bg-gradient-to-r from-sky to-white px-5 py-4">
-              <div class="flex items-center gap-3">
-                <div class="inline-flex rounded-lg bg-sky p-2 text-primary">
-                  <component :is="activeFeatureModal.icon" class="h-5 w-5" />
+              class="shrink-0 flex items-start justify-between gap-4 border-b border-white/10 bg-[#23253b] px-5 py-4 sm:px-6">
+              <div class="flex items-center gap-3 min-w-0">
+                <div class="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-[#eab308]/35 bg-[#eab308]/15 text-[#facc15]">
+                  <component :is="activeFeatureModal.icon" class="h-5 w-5" :stroke-width="1.5" />
                 </div>
-                <div>
-                  <p class="text-[11px] font-bold uppercase tracking-[0.14em] text-primary">Detail Keunggulan</p>
-                  <h3 id="feature-modal-title" class="text-lg md:text-xl font-bold text-text">{{
-                    activeFeatureModal.title }}
+                <div class="min-w-0">
+                  <p class="text-xs font-medium text-[#facc15]">Detail keunggulan</p>
+                  <h3 id="feature-modal-title" class="text-base sm:text-lg font-semibold text-white leading-snug">
+                    {{ activeFeatureModal.title }}
                   </h3>
                 </div>
               </div>
               <button type="button"
-                class="inline-flex h-9 w-9 items-center justify-center rounded-full border border-border text-gray-500 hover:bg-background hover:text-text transition-colors"
+                class="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-white/15 bg-white/5 text-white/80 hover:bg-white/12 hover:text-white transition-colors cursor-pointer"
                 aria-label="Tutup" @click="closeFeatureModal">
-                <XIcon class="h-4 w-4" />
+                <XIcon class="h-4 w-4" :stroke-width="1.5" />
               </button>
             </div>
 
-            <div class="px-5 py-5 md:px-6 md:py-6">
-              <p class="text-sm text-gray-700 leading-relaxed">
+            <div class="flex-1 min-h-0 overflow-y-auto overscroll-contain px-5 py-5 sm:px-6 sm:py-6">
+              <p class="text-sm text-[#cbd5e1] leading-relaxed">
                 {{ activeFeatureModal.longDesc }}
               </p>
-              <ul class="mt-4 space-y-2.5">
+              <ul class="mt-4 space-y-2.5 border-t border-white/10 pt-4">
                 <li v-for="point in activeFeatureModal.points" :key="point"
-                  class="flex items-start gap-2.5 text-sm text-gray-700">
-                  <span class="mt-1.5 h-2 w-2 rounded-full bg-secondary shrink-0" />
+                  class="flex items-start gap-2.5 text-sm text-[#e2e8f0] leading-relaxed">
+                  <span class="mt-2 h-1.5 w-1.5 rounded-full bg-[#eab308] shrink-0" />
                   <span>{{ point }}</span>
                 </li>
               </ul>
+            </div>
+
+            <div class="shrink-0 border-t border-white/10 bg-[#23253b] px-5 py-3 sm:px-6 flex justify-end">
+              <button type="button"
+                class="inline-flex h-9 items-center justify-center rounded-lg border border-white/15 bg-white/8 px-4 text-sm font-medium text-white hover:bg-white/15 transition-colors cursor-pointer"
+                @click="closeFeatureModal">
+                Tutup
+              </button>
             </div>
           </div>
         </div>
       </Transition>
     </Teleport>
+
     <Teleport to="body">
       <Transition name="member-slide-fade">
-        <div v-if="isGalleryOpen" class="fixed inset-0 z-[130] flex flex-col bg-black/92 backdrop-blur-sm" role="dialog"
+        <div v-if="isGalleryOpen" class="fixed inset-0 z-[130] flex flex-col bg-[#0B0D14]/95 backdrop-blur-sm" role="dialog"
           aria-modal="true" aria-label="Galeri Kegiatan" @click.self="closeGallery">
-          <div class="flex items-center justify-between gap-3 px-4 md:px-8 py-4">
-            <p class="text-sm md:text-base font-bold text-white">
+          <div class="flex items-center justify-between gap-3 px-4 md:px-8 py-4 border-b border-white/10">
+            <p class="text-sm md:text-base font-semibold text-white">
               Galeri Kegiatan
-              <span class="ml-2 text-white/60 font-semibold">{{ activeGalleryIndex + 1 }} / {{ galleryImages.length
-              }}</span>
+              <span class="ml-2 text-white/60 font-normal tabular-nums">{{ activeGalleryIndex + 1 }} / {{ galleryImages.length }}</span>
             </p>
             <div class="flex items-center gap-2">
               <button type="button" @click="toggleGallerySlideshow"
-                class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/30 bg-white/10 text-white transition hover:bg-white/20"
+                class="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-white/15 bg-white/8 text-white transition-colors hover:bg-white/15 cursor-pointer"
                 :aria-label="isGallerySlideshow ? 'Hentikan slideshow' : 'Mulai slideshow'">
-                <Pause v-if="isGallerySlideshow" class="h-4 w-4" />
-                <Play v-else class="h-4 w-4" />
+                <Pause v-if="isGallerySlideshow" class="h-4 w-4" :stroke-width="1.5" />
+                <Play v-else class="h-4 w-4" :stroke-width="1.5" />
               </button>
               <button type="button" @click="closeGallery"
-                class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/30 bg-white/10 text-white transition hover:bg-white/20"
+                class="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-white/15 bg-white/8 text-white transition-colors hover:bg-white/15 cursor-pointer"
                 aria-label="Tutup galeri">
-                <XIcon class="h-5 w-5" />
+                <XIcon class="h-5 w-5" :stroke-width="1.5" />
               </button>
             </div>
           </div>
 
-          <div class="relative flex-1 flex items-center justify-center px-4 md:px-20 overflow-hidden">
+          <div class="relative flex-1 flex items-center justify-center px-3 sm:px-4 md:px-20 overflow-hidden">
             <button type="button" @click="prevGalleryImage"
-              class="absolute left-2 md:left-6 z-10 inline-flex h-11 w-11 md:h-14 md:w-14 items-center justify-center rounded-full border border-white/30 bg-black/50 text-white transition hover:bg-black/70 hover:scale-105"
+              class="absolute left-2 md:left-6 z-10 inline-flex h-10 w-10 md:h-12 md:w-12 items-center justify-center rounded-lg border border-white/20 bg-black/60 text-white transition-colors hover:bg-black/80 cursor-pointer"
               aria-label="Foto sebelumnya">
-              <ChevronLeft class="h-6 w-6" />
+              <ChevronLeft class="h-5 w-5" :stroke-width="1.5" />
             </button>
             <Transition :name="galleryTransitionName" mode="out-in">
               <img :key="`gallery-main-${activeGalleryIndex}`" :src="galleryImages[activeGalleryIndex]"
                 :alt="`Dokumentasi kegiatan ${activeGalleryIndex + 1}`"
-                class="max-h-[68vh] max-w-full rounded-2xl object-contain shadow-2xl shadow-black/60" />
+                class="max-h-[66dvh] max-w-full rounded-xl object-contain shadow-2xl shadow-black/60" />
             </Transition>
             <button type="button" @click="nextGalleryImage"
-              class="absolute right-2 md:right-6 z-10 inline-flex h-11 w-11 md:h-14 md:w-14 items-center justify-center rounded-full border border-white/30 bg-black/50 text-white transition hover:bg-black/70 hover:scale-105"
+              class="absolute right-2 md:right-6 z-10 inline-flex h-10 w-10 md:h-12 md:w-12 items-center justify-center rounded-lg border border-white/20 bg-black/60 text-white transition-colors hover:bg-black/80 cursor-pointer"
               aria-label="Foto berikutnya">
-              <ChevronRight class="h-6 w-6" />
+              <ChevronRight class="h-5 w-5" :stroke-width="1.5" />
             </button>
           </div>
 
-          <div class="px-4 md:px-8 py-4">
+          <div class="px-4 md:px-8 py-4 border-t border-white/10">
             <div class="flex gap-2 overflow-x-auto pb-1 gallery-thumb-strip">
               <button v-for="(img, i) in galleryImages" :key="`gallery-thumb-${i}`" type="button"
                 @click="goToGalleryImage(i)"
-                class="relative shrink-0 h-14 w-20 md:h-16 md:w-24 overflow-hidden rounded-lg border-2 transition"
-                :class="activeGalleryIndex === i ? 'border-yellow-300 opacity-100 scale-105' : 'border-transparent opacity-55 hover:opacity-90'"
+                class="relative shrink-0 h-14 w-20 md:h-16 md:w-24 overflow-hidden rounded-lg border-2 transition-colors cursor-pointer"
+                :class="activeGalleryIndex === i ? 'border-[#2F6BFF] opacity-100' : 'border-transparent opacity-55 hover:opacity-90'"
                 :aria-label="`Lihat foto ${i + 1}`">
                 <img :src="img" :alt="`Thumbnail ${i + 1}`" class="h-full w-full object-cover" loading="lazy" />
               </button>
@@ -588,105 +599,108 @@
 
     <TeacherModal :is-open="isTeacherModalOpen" :teachers="teachers" :cv-template-url="cvTemplateUrl"
       @close="closeTeacherModal" />
+
     <Teleport to="body">
       <Transition name="member-slide-fade">
         <div v-if="activeMemberModal"
-          class="fixed inset-0 z-[125] flex items-center justify-center bg-black/55 p-4 backdrop-blur-[2px]"
+          class="fixed inset-0 z-[125] flex items-end sm:items-center justify-center bg-black/60 p-0 sm:p-4 backdrop-blur-[2px]"
           role="dialog" aria-modal="true" aria-labelledby="member-modal-title" @click.self="closeMemberModal">
           <div
-            class="w-full max-w-3xl overflow-hidden rounded-3xl relative border border-border bg-white shadow-2xl shadow-black/20">
-            <button type="button" @click="closeMemberModal"
-              class="absolute right-3 top-3 z-40 inline-flex h-10 w-10 items-center justify-center rounded-full bg-black/65 text-white shadow-lg transition hover:bg-black/80 focus:outline-none focus:ring-2 focus:ring-white/90"
-              aria-label="Tutup detail anggota">
-              <XIcon class="h-5 w-5" />
-            </button>
-            <div class="overflow-y-auto h-[700px] bg-cover bg-center absolute z-30 px-5 py-5 md:px-6 md:py-6">
-              <div class="rounded-2xl p-4 md:p-6">
-                <div class="grid gap-4 md:grid-cols-[220px_1fr] md:items-center">
-                  <div class="relative mx-auto w-40 md:w-52">
-                    <div class="h-40 w-40 overflow-hidden rounded-full border-4 border-white shadow-lg md:h-52 md:w-52">
-                      <img :src="activeMemberModal.image" :alt="activeMemberModal.name"
-                        class="h-full w-full object-cover object-top" />
-                    </div>
-                    <div class="absolute bottom-0 right-0 z-30 flex items-center justify-center">
-                      <span class="block loader" />
-                    </div>
-                  </div>
+            class="w-full sm:max-w-3xl flex flex-col overflow-hidden rounded-t-2xl sm:rounded-2xl border border-white/15 bg-[#1c1d2f] shadow-2xl shadow-black/40 max-h-[90dvh]">
+            <div class="h-1 w-full bg-[#eab308] shrink-0" />
+            <div class="shrink-0 flex items-center justify-between gap-4 border-b border-white/10 bg-[#23253b] px-5 py-4 sm:px-6">
+              <p id="member-modal-title" class="text-sm font-semibold text-white">
+                Profil Pembina & Pengurus
+              </p>
+              <button type="button" @click="closeMemberModal"
+                class="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-white/15 bg-white/5 text-white/80 hover:bg-white/12 hover:text-white transition-colors cursor-pointer"
+                aria-label="Tutup detail anggota">
+                <XIcon class="h-4 w-4" :stroke-width="1.5" />
+              </button>
+            </div>
 
-                  <div class="space-y-2 text-left">
-                    <p class="text-[11px] font-bold uppercase tracking-[0.14em] text-primary">Data Diri</p>
-                    <h4 class="text-xl font-extrabold leading-tight text-text md:text-2xl">{{ activeMemberModal.name }}
-                    </h4>
-                    <p class="text-sm font-semibold uppercase tracking-wide text-primary">{{ activeMemberModal.jabatan
-                    }}
-                    </p>
-                    <div class="mt-3 space-y-1.5 text-sm text-gray-700">
-                      <p><span class="font-semibold text-text">Tempat, Tanggal Lahir:</span> {{
-                        activeMemberModal.profile.birthPlaceDate }}</p>
-                    </div>
-                    <p v-if="activeMemberModal.profile.summary" class="mt-3 text-sm text-gray-700 leading-relaxed">
-                      {{ activeMemberModal.profile.summary }}
-                    </p>
+            <div class="flex-1 min-h-0 overflow-y-auto overscroll-contain p-5 sm:p-6">
+              <div class="grid gap-5 sm:grid-cols-[180px_1fr] items-start">
+                <div class="mx-auto sm:mx-0 w-36 sm:w-full">
+                  <div class="aspect-[3/4] w-full overflow-hidden rounded-xl border border-white/15 bg-[#23253b]">
+                    <img :src="activeMemberModal.image" :alt="activeMemberModal.name"
+                      class="h-full w-full object-cover object-top" />
                   </div>
                 </div>
 
-                <div v-if="activeMemberModal.profile.personal?.length" class="mt-6 rounded-xl">
-                  <p
-                    class="text-[11px] font-bold uppercase tracking-[0.14em] text-white bg-gradient-to-r from-primary to-white px-4 py-1 rounded-full mb-2 inline-block">
-                    Data Pribadi</p>
-                  <ul class="member-history-list mt-3 text-sm text-gray-700">
-                    <li v-for="item in activeMemberModal.profile.personal" :key="item"
-                      class="member-history-item flex items-start gap-2">
-                      <span class="member-history-dot mt-1.5 h-2 w-2 shrink-0 rounded-full bg-secondary" />
+                <div class="space-y-2 text-left">
+                  <p class="text-xs font-medium text-[#facc15]">Data diri</p>
+                  <h4 class="text-xl sm:text-2xl font-semibold leading-tight text-white">
+                    {{ activeMemberModal.name }}
+                  </h4>
+                  <p class="text-sm font-medium text-[#facc15]">
+                    {{ activeMemberModal.jabatan }}
+                  </p>
+                  <div class="pt-2 text-sm text-[#cbd5e1]">
+                    <span class="font-medium text-white">Tempat, tanggal lahir:</span>
+                    <span class="ml-1 tabular-nums">{{ activeMemberModal.profile.birthPlaceDate }}</span>
+                  </div>
+                  <p v-if="activeMemberModal.profile.summary" class="pt-2 text-sm text-[#cbd5e1] leading-relaxed">
+                    {{ activeMemberModal.profile.summary }}
+                  </p>
+                </div>
+              </div>
+
+              <div v-if="activeMemberModal.profile.personal?.length"
+                class="mt-6 rounded-xl border border-white/10 bg-[#23253b] p-4">
+                <p class="text-xs font-semibold text-[#facc15] pb-2 border-b border-white/10">
+                  Data pribadi
+                </p>
+                <ul class="mt-3 space-y-2 text-sm text-[#e2e8f0]">
+                  <li v-for="item in activeMemberModal.profile.personal" :key="item"
+                    class="flex items-start gap-2.5 leading-relaxed">
+                    <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#eab308]" />
+                    <span>{{ item }}</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="mt-4 grid gap-4 grid-cols-1 md:grid-cols-2">
+                <div class="rounded-xl border border-white/10 bg-[#23253b] p-4">
+                  <p class="text-xs font-semibold text-[#facc15] pb-2 border-b border-white/10">
+                    Riwayat pendidikan formal
+                  </p>
+                  <ul class="mt-3 space-y-2 text-sm text-[#e2e8f0]">
+                    <li v-for="item in activeMemberModal.profile.education" :key="item"
+                      class="flex items-start gap-2.5 leading-relaxed">
+                      <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#eab308]" />
                       <span>{{ item }}</span>
                     </li>
                   </ul>
                 </div>
 
-                <div class="mt-8 grid gap-4 grid-cols-1 md:grid-cols-2">
-                  <div class="rounded-xl">
-                    <p
-                      class="text-[11px] font-bold uppercase tracking-[0.14em] text-white bg-gradient-to-r from-primary to-white px-4 py-1 rounded-full mb-2">
-                      Riwayat Pendidikan Formal</p>
-                    <ul class="member-history-list mt-3 text-sm text-gray-700">
-                      <li v-for="item in activeMemberModal.profile.education" :key="item"
-                        class="member-history-item flex items-start gap-2">
-                        <span class="member-history-dot mt-1.5 h-2 w-2 shrink-0 rounded-full bg-secondary" />
-                        <span>{{ item }}</span>
-                      </li>
-                    </ul>
-                  </div>
+                <div v-if="activeMemberModal.profile.organization?.length"
+                  class="rounded-xl border border-white/10 bg-[#23253b] p-4">
+                  <p class="text-xs font-semibold text-[#facc15] pb-2 border-b border-white/10">
+                    {{ activeMemberModal.profile.organizationHeading || 'Riwayat organisasi' }}
+                  </p>
+                  <ul class="mt-3 space-y-2 text-sm text-[#e2e8f0]">
+                    <li v-for="item in activeMemberModal.profile.organization" :key="item"
+                      class="flex items-start gap-2.5 leading-relaxed">
+                      <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#eab308]" />
+                      <span>{{ item }}</span>
+                    </li>
+                  </ul>
+                </div>
 
-                  <div v-if="activeMemberModal.profile.organization?.length" class="rounded-xl">
-                    <p
-                      class="text-[11px] font-bold uppercase tracking-[0.14em] text-white bg-gradient-to-r from-primary to-white px-4 py-1 rounded-full mb-2">
-                      {{ activeMemberModal.profile.organizationHeading || 'Riwayat Organisasi' }}</p>
-                    <ul class="member-history-list mt-3 text-sm text-gray-700">
-                      <li v-for="item in activeMemberModal.profile.organization" :key="item"
-                        class="member-history-item flex items-start gap-2">
-                        <span class="member-history-dot mt-1.5 h-2 w-2 shrink-0 rounded-full bg-secondary" />
-                        <span>{{ item }}</span>
-                      </li>
-                    </ul>
-                  </div>
-
-                  <div class="rounded-xl md:col-span-2 mt-4">
-                    <p
-                      class="text-[11px] font-bold uppercase tracking-[0.14em] text-white bg-gradient-to-r from-primary to-white/30 px-4 py-1 rounded-full mb-2">
-                      Riwayat Pekerjaan</p>
-                    <ul class="member-history-list mt-3 text-sm text-gray-700">
-                      <li v-for="item in activeMemberModal.profile.work" :key="item"
-                        class="member-history-item flex items-start gap-2">
-                        <span class="member-history-dot mt-1.5 h-2 w-2 shrink-0 rounded-full bg-secondary" />
-                        <span class="w-8/12">{{ item }}</span>
-                      </li>
-                    </ul>
-                  </div>
+                <div class="rounded-xl border border-white/10 bg-[#23253b] p-4 md:col-span-2">
+                  <p class="text-xs font-semibold text-[#facc15] pb-2 border-b border-white/10">
+                    Riwayat pekerjaan
+                  </p>
+                  <ul class="mt-3 space-y-2 text-sm text-[#e2e8f0]">
+                    <li v-for="item in activeMemberModal.profile.work" :key="item"
+                      class="flex items-start gap-2.5 leading-relaxed">
+                      <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#eab308]" />
+                      <span>{{ item }}</span>
+                    </li>
+                  </ul>
                 </div>
               </div>
-            </div>
-            <div>
-              <img :src="cvTemplateUrl" alt="CV Template" class="selayang-card-breathe w-full relative z-10 h-screen" />
             </div>
           </div>
         </div>
@@ -1428,24 +1442,32 @@ const programBadge = (program) => {
   return { label: mode, isVip: false, className: 'bg-background text-text border-border' }
 }
 
+const scrollToTargetWithOffset = (target) => {
+  if (!target) return
+  const navOffset = 96
+  const top = Math.max(0, target.getBoundingClientRect().top + window.scrollY - navOffset)
+  window.scrollTo({ top, behavior: 'smooth' })
+}
+
 const scrollToHash = () => {
   const id = String(route.hash || '').replace('#', '')
   if (!id) return
   const target = document.getElementById(id)
   if (target) {
-    setTimeout(() => target.scrollIntoView({ behavior: 'smooth', block: 'start' }), 80)
+    setTimeout(() => scrollToTargetWithOffset(target), 80)
   }
 }
 
 const scrollToSection = (id) => {
   isMobileMenuOpen.value = false
-  const target = document.getElementById(id)
-  if (target) {
-    target.scrollIntoView({ behavior: 'smooth', block: 'start' })
+  if (id === 'selayang-pandang' || id === 'about-us') {
+    router.push(`/${id}`)
+    return
   }
 
-  if (id == 'selayang-pandang' || id == 'about-us') {
-    router.push(`/${id}`)
+  const target = document.getElementById(id)
+  if (target) {
+    scrollToTargetWithOffset(target)
   }
 }
 

@@ -3,39 +3,39 @@
     <Transition name="modal">
       <div v-if="show" class="fixed inset-0 z-50 overflow-y-auto">
         <!-- Backdrop -->
-        <div class="fixed inset-0 bg-black/50 backdrop-blur-sm transition-opacity" @click="handleBackdropClick"></div>
+        <div class="fixed inset-0 bg-black/55 backdrop-blur-[2px] transition-opacity" @click="handleBackdropClick"></div>
         
         <!-- Modal Container -->
-        <div class="flex min-h-full items-center justify-center p-4">
-          <div class="relative bg-white rounded-[2rem] shadow-2xl shadow-black/10 max-w-md w-full transform transition-all border border-gray-100">
+        <div class="flex min-h-full items-end sm:items-center justify-center p-0 sm:p-4">
+          <div class="relative bg-white rounded-t-2xl sm:rounded-2xl shadow-xl shadow-black/15 max-w-md w-full transform transition-[opacity,transform] border border-[#DCE6F2]">
             <!-- Icon -->
-            <div class="pt-8 px-8 text-center">
-              <div class="mx-auto w-16 h-16 rounded-full flex items-center justify-center" :class="iconBgClass">
-                <component :is="iconComponent" class="h-8 w-8" />
+            <div class="pt-6 px-6 text-center">
+              <div class="mx-auto w-12 h-12 rounded-xl flex items-center justify-center" :class="iconBgClass">
+                <component :is="iconComponent" class="h-6 w-6" :stroke-width="1.5" />
               </div>
             </div>
 
             <!-- Content -->
-            <div class="px-8 py-6 text-center">
-              <h3 class="text-2xl font-bold text-[#1A1A1A] mb-3">{{ title }}</h3>
-              <p class="text-gray-500 leading-relaxed">{{ message }}</p>
+            <div class="px-6 py-4 text-center">
+              <h3 class="text-lg sm:text-xl font-semibold text-[#1D2B4F] mb-2">{{ title }}</h3>
+              <p class="text-sm text-[#4B5565] leading-relaxed">{{ message }}</p>
             </div>
 
             <!-- Actions -->
-            <div class="px-8 pb-8 flex gap-3" :class="hasCancelAction ? 'flex-row' : 'flex-col'">
+            <div class="px-6 pb-6 pt-2 flex gap-3" :class="hasCancelAction ? 'flex-row' : 'flex-col'">
               <button
                 v-if="hasCancelAction"
                 @click="handleCancel"
-                class="flex-1 px-6 py-3 rounded-full border border-gray-200 text-gray-700 font-medium hover:bg-gray-50 transition-colors cursor-pointer"
+                class="flex-1 h-10 px-4 rounded-lg border border-[#DCE6F2] bg-white text-sm text-[#1D2B4F] font-medium hover:bg-[#F5F7FA] transition-colors cursor-pointer"
               >
                 {{ cancelText }}
               </button>
               <button
                 @click="handleConfirm"
-                class="flex-1 inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full font-medium text-white transition-all transform hover:scale-[1.02] cursor-pointer shadow-lg"
+                class="flex-1 h-10 inline-flex items-center justify-center gap-2 px-4 rounded-lg text-sm font-medium text-white transition-colors cursor-pointer"
                 :class="confirmButtonClass"
               >
-                <Trash2 v-if="type === 'danger'" class="h-4 w-4" />
+                <Trash2 v-if="type === 'danger'" class="h-4 w-4" :stroke-width="1.5" />
                 {{ confirmText }}
               </button>
             </div>
@@ -110,12 +110,12 @@ const iconBgClass = computed(() => {
 
 const confirmButtonClass = computed(() => {
   switch (props.type) {
-    case 'success': return 'bg-[#9DB359] shadow-[#9DB359]/20 hover:bg-[#8ca34b]'
-    case 'error': return 'bg-red-600 shadow-red-600/20 hover:bg-red-700'
-    case 'warning': return 'bg-yellow-500 shadow-yellow-500/20 hover:bg-yellow-600'
-    case 'confirm': return 'bg-[#1A1A1A] shadow-black/20 hover:bg-black'
-    case 'danger': return 'bg-red-600 shadow-red-600/20 hover:bg-red-700'
-    default: return 'bg-[#1A1A1A] shadow-black/20 hover:bg-black'
+    case 'success': return 'bg-[#16a34a] hover:bg-[#15803d]'
+    case 'error': return 'bg-[#dc2626] hover:bg-[#b91c1c]'
+    case 'warning': return 'bg-[#d97706] hover:bg-[#b45309]'
+    case 'confirm': return 'bg-[#123B8F] hover:bg-[#0f3178]'
+    case 'danger': return 'bg-[#dc2626] hover:bg-[#b91c1c]'
+    default: return 'bg-[#123B8F] hover:bg-[#0f3178]'
   }
 })
 

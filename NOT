@@ -1,0 +1,10 @@
+php = [PHP 8.5.8 (cli) (built: Jul  1 2026 04:02:00) (ZTS Visual C++ 2022 x64)]
+composer = [Composer version 2.10.2 2026-07-01 11:24:45]
+node = [v24.17.0]
+npm = [11.13.0]
+docker = FOUND
+vendor=False
+node_modules=True
+public_build=False
+sqlite=False
+mariadb-data items=2
